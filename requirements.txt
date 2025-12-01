@@ -1,0 +1,6 @@
+phonenumbers
+customtkinter
+geopy
+tkintermapview
+pillow
+requests
